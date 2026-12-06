@@ -170,7 +170,7 @@ const editDashProjectMetadata = async (id, name, description) => {
     return res
 }
 
-var DashFetch = (path, json) => {
+var DashFetch = (path, json = {}) => {
     const req = fetch(`https://${DashAttachData.apiUrl}${path}`, json)
     return req
 }
