@@ -133,6 +133,12 @@ await DashAttach.info.studios.trumbnailURL(id) // Return: string
 await DashAttach.info.studios.stats.projects(id) // Return: number
 await DashAttach.info.studios.getComments(id, limit) // Return: array
 ```
+### Avatar Frames
+```JavaScript
+await DashAttach.avatarFrames.list() // Return: array
+DashAttach.avatarFrames.getUrl(frameId) // Return: string
+await DashAttach.avatarFrames.getData(number: frameId) // Return: object
+```
 ### Actions
 ```JavaScript
 await DashAttach.actions.setDescription(description) // set my description

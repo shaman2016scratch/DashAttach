@@ -5,6 +5,7 @@ import auth from "./src/components/auth.js"
 import info from "./src/components/information.js"
 import actions from "./src/components/actions.js"
 import dbp from "./src/components/dbp.js"
+import avatarFrames from "./src/components/avatar-frames.js"
 import dev from "./src/components/dev/index.js"
 
 const DashAttach = {
@@ -81,7 +82,8 @@ const DashAttach = {
         limit = getLimit(limit)
         const result = await (await fetch(`https://${DashAttachData.apiUrl}/projects/latest?offset=${offset}&limit=${limit}`)).json()
         return result.projects
-    }
+    },
+    avatarFrames
 }
 
 export default DashAttach

@@ -259,6 +259,19 @@ const getDashUserComments = async (id, limit) => {
     return res
 }
 
+const getDashAvatarFrames = async () => {
+    limit = getLimit(limit)
+    const req = await DashFetch(`/avatar-frames`, {
+        method: 'GET',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        credentials: 'include'
+    })
+    const res = await req.json()
+    return res
+}
+
 export {
     checkIsLogin,
     singinDash,
@@ -284,5 +297,6 @@ export {
     getDashUserStudios,
     getDashProjectComments,
     getDashStudioComments,
-    getDashUserComments
+    getDashUserComments,
+    getDashAvatarFrames
 }
