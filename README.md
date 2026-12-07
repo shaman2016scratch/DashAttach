@@ -90,6 +90,9 @@ await DashAttach.info.users.getActions(user, offset, limit) // get actions of us
 await DashAttach.info.users.getAvatarFrame(user) // get avatar frame of user. Return: string or null
 await DashAttach.info.users.getStudios(user, offset, limit) // Return: array
 await DashAttach.info.users.getComments(id, limit) // Return: array
+await DashAttach.info.users.isDashTeam(user) // Return: boolean
+await DashAttach.info.users.isDashDeveloper(user) // Return: boolean
+await DashAttach.info.users.isDashModerator(user) // Return: boolean
 /*
     Argument types:
     id = get info by id

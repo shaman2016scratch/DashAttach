@@ -125,10 +125,22 @@ const info = {
             const result = await getDashUserStudios(user, offset, limit)
             return result || []
         },
-        getComments: async (project, limit) => {
-            const result = await getDashUserComments(project, limit)
+        getComments: async (user, limit) => {
+            const result = await getDashUserComments(user, limit)
             return result.comments || []
         },
+        isDashTeam: async (user) => {
+            const result = await getDashUser(user)
+            return (["dashteam", "dt-moderator"]).includes(result.role)
+        },
+        isDashDeveloper: async (user) => {
+            const result = await getDashUser(user)
+            return result.role === "dashteam"
+        },
+        isDashModerator: async (user) => {
+            const result = await getDashUser(user)
+            return result.role === "dashteam"
+        }
     },
     projects: {
         getName: async (project) => {
